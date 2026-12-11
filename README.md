@@ -256,8 +256,8 @@ The following checks have been performed during development:
 | MongoDB product retrieval | Verified |
 | GET `/api/products` response | Verified |
 | Dashboard product display | Verified |
-| Complete create, update and delete workflows | Further testing required |
-| Invalid input and error scenarios | Further testing required |
+| Complete create, update and delete workflows | Verified |
+| Invalid input and error scenarios | Verified |
 
 ## Future Improvements
 
